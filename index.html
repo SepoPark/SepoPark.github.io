@@ -1,159 +1,109 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Joseph Park's portfolio of physics, mathematics, computation, and interactive notes." />
-    <meta name="theme-color" content="#07110f" />
-    <title>Joseph Park</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <meta name="description" content="Joseph Park's personal portfolio: projects, writing, research, and notes." />
+    <meta name="theme-color" content="#f7f3ea" />
+    <title>Joseph Park — Portfolio & Journal</title>
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script src="/content/activities.js" defer></script>
+    <script src="/assets/js/site.js" defer></script>
   </head>
-  <body>
+  <body data-page="home">
     <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Joseph Park, home">
-        <span class="brand-mark" aria-hidden="true">JP</span>
-        <span class="brand-name">Joseph Park</span>
+    <header class="site-header">
+      <a class="site-brand" href="/" aria-label="Joseph Park, home">
+        <span class="brand-stamp" aria-hidden="true">JP</span>
+        <span><strong>Joseph Park</strong><small>Portfolio & Journal</small></span>
       </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#notes">Notes</a>
-        <a href="#about">About</a>
-        <a href="#connect">Connect</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/activities/">Activities</a>
+        <a href="/writing/">Writing</a>
+        <a href="/#about">About</a>
+        <a class="nav-create" href="/create/">Author tools</a>
       </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.91-.11-1.35A7 7 0 0 1 12 3Z" /></svg>
-      </button>
+      <button class="theme-button" type="button" data-theme-toggle aria-label="Switch to dark theme">Theme</button>
     </header>
 
     <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="orbit-field" aria-hidden="true">
-          <span class="orbit orbit-one"></span>
-          <span class="orbit orbit-two"></span>
-          <span class="orbit orbit-three"></span>
-          <span class="orbit-core"></span>
-        </div>
+      <section class="home-hero">
         <div class="hero-copy">
-          <p class="eyebrow">Physics · Mathematics · Computation</p>
-          <h1 id="hero-title">Joseph Park</h1>
-          <p class="hero-intro">
-            A portfolio of research projects, exploratory writing, and future interactive notes
-            about physics, mathematics, and computation.
-          </p>
+          <p class="eyebrow">Hello, I’m Joseph.</p>
+          <h1>A home for the things I <em>make, study,</em> and <em>write.</em></h1>
+          <p class="hero-lede">This is my personal portfolio and working journal—a growing collection of research, creative projects, interactive explanations, and long-form writing.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work</a>
-            <a class="button button-quiet" href="https://github.com/SepoPark">View GitHub <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="/activities/">Browse my activities</a>
+            <a class="text-link" href="/writing/">Read my writing</a>
           </div>
         </div>
-        <div class="hero-index" aria-label="Research coordinates">
-          <div><span>01</span> Quantum geometry</div>
-          <div><span>02</span> Gravitation & cosmology</div>
-          <div><span>03</span> Computational physics</div>
+        <div class="hero-desk" aria-label="Portfolio themes">
+          <div class="paper-card paper-one"><span>Research</span><strong>Questions worth following</strong></div>
+          <div class="paper-card paper-two"><span>Writing</span><strong>Stories and books in progress</strong></div>
+          <div class="paper-card paper-three"><span>Notes</span><strong>Ideas made interactive</strong></div>
         </div>
       </section>
 
-      <section class="statement section-shell" aria-label="Introduction">
-        <p class="section-kicker">Research portfolio</p>
-        <p class="statement-text">
-          I document projects, calculations, and the questions that guide my study. Over time,
-          this portfolio will also grow into a collection of intuitive, interactive explanations
-          of physical concepts.
-        </p>
-      </section>
-
-      <section class="work section-shell" id="work" aria-labelledby="work-title">
+      <section class="featured-section page-shell" aria-labelledby="featured-title">
         <div class="section-heading">
-          <div><p class="section-kicker">Selected work</p><h2 id="work-title">Ideas under construction</h2></div>
-          <p>Projects are presented as evolving investigations, not finished answers.</p>
+          <div><p class="eyebrow">Currently making</p><h2 id="featured-title">Book writing</h2></div>
+          <p>An evolving space for long-form writing, drafts, and the process behind the work.</p>
         </div>
-        <div class="project-list">
-          <article class="project project-featured">
-            <div class="project-meta"><span>Research manuscript</span><span>Quantum geometry</span></div>
-            <div class="project-body">
-              <p class="project-number">01</p>
-              <div>
-                <h3>From Berry curvature to intrinsic quantum geometry</h3>
-                <p>An investigation of how local quantum-state geometry, topology, and intrinsic curvature meet in a spin-1 synthetic monopole.</p>
-                <span class="project-status">Detailed project page in preparation</span>
-              </div>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-meta"><span>Exploratory report</span><span>Gauge theory</span></div>
-            <div class="project-body">
-              <p class="project-number">02</p>
-              <div>
-                <h3>Electromagnetic potential as a connection</h3>
-                <p>A geometric reading of the electromagnetic potential through local gauge symmetry, principal bundles, connections, and curvature.</p>
-                <span class="project-status">Detailed project page in preparation</span>
-              </div>
-            </div>
-          </article>
+        <a class="featured-story" href="/activity/?id=book-writing">
+          <div class="book-object" aria-hidden="true">
+            <div class="book-spine">WORK IN PROGRESS</div>
+            <div class="book-cover"><span>Joseph Park</span><strong>Book writing</strong><small>Notes, drafts, and updates</small></div>
+          </div>
+          <div class="featured-copy">
+            <span class="status-pill">In progress</span>
+            <h3>Following a book from idea to finished work</h3>
+            <p>This page is ready for the title, premise, excerpts, process notes, and milestones you choose to share.</p>
+            <span class="read-link">View the project</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="latest-section page-shell" aria-labelledby="latest-title">
+        <div class="section-heading section-heading-inline">
+          <div><p class="eyebrow">Portfolio</p><h2 id="latest-title">Recent activities</h2></div>
+          <a class="text-link" href="/activities/">View everything</a>
+        </div>
+        <div class="activity-grid" data-activity-list data-limit="4"></div>
+        <noscript><p>Please enable JavaScript to view the activity collection.</p></noscript>
+      </section>
+
+      <section class="categories-section page-shell" aria-labelledby="categories-title">
+        <p class="eyebrow">Explore by interest</p>
+        <h2 id="categories-title">One person, many kinds of work.</h2>
+        <div class="category-grid">
+          <a href="/activities/?category=Research"><span>Research</span><p>Physics, mathematics, computation, and questions I keep returning to.</p></a>
+          <a href="/writing/"><span>Writing</span><p>Book projects, essays, stories, and reflections on making them.</p></a>
+          <a href="/activities/?category=Interactive%20Note"><span>Interactive notes</span><p>Ideas explained through diagrams and experiments you can manipulate.</p></a>
+          <a href="/activities/?category=Creative"><span>Creative work</span><p>Projects that cross design, storytelling, code, and making by hand.</p></a>
         </div>
       </section>
 
-      <section class="notes section-shell" id="notes" aria-labelledby="notes-title">
-        <div class="section-heading">
-          <div><p class="section-kicker">Notes · Growing collection</p><h2 id="notes-title">Interactive physics notes</h2></div>
-          <p>Visual experiments for building intuition about physical and mathematical ideas.</p>
-        </div>
-        <div class="note-grid">
-          <a class="note-card note-card-live" href="notes/calculus-of-variations/">
-            <div class="note-symbol" aria-hidden="true">δ</div><p class="note-label">Interactive note · Calculus of variations</p>
-            <h3>Shake a function, not a number</h3>
-            <p>Draw a curve, perturb its entire shape, and watch an arc-length functional respond.</p>
-            <span class="note-foot">Open the interactive note <span aria-hidden="true">↗</span></span>
-          </a>
-          <article class="note-card">
-            <div class="note-symbol" aria-hidden="true">Q</div><p class="note-label">Planned note · Quantum states</p>
-            <h3>Seeing quantum geometry</h3>
-            <p>An intuitive, visual route through quantum states, distance, Berry curvature, and holonomy.</p>
-            <span class="note-foot">Interactive diagrams · Geometry · Topology</span>
-          </article>
-          <article class="note-card">
-            <div class="note-symbol" aria-hidden="true">G</div><p class="note-label">Planned note · Gravitation</p>
-            <h3>Watching spacetime curve</h3>
-            <p>Diagrams for building intuition about curvature, geodesics, and dynamical spacetime.</p>
-            <span class="note-foot">Interactive diagrams · Relativity · Cosmology</span>
-          </article>
-          <article class="note-card">
-            <div class="note-symbol" aria-hidden="true">F</div><p class="note-label">Planned note · Fields</p>
-            <h3>Fields, forces, and symmetry</h3>
-            <p>Interactive pictures connecting local symmetry, potentials, fields, and measurable effects.</p>
-            <span class="note-foot">Interactive diagrams · Gauge theory · Forces</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="about section-shell" id="about" aria-labelledby="about-title">
-        <div class="about-copy"><p class="section-kicker">About</p><h2 id="about-title">I learn by rebuilding ideas from first principles.</h2></div>
-        <div class="about-body">
-          <p>My interests sit at the boundary of physics and geometry. I am drawn to questions where an abstract mathematical structure becomes physically measurable—and where a calculation exposes something intuition alone cannot.</p>
-          <p>This site is deliberately a work in progress. It will grow with research summaries, derivations, computational experiments, and clear records of what is known, inferred, or still uncertain.</p>
-        </div>
-      </section>
-
-      <section class="connect section-shell" id="connect" aria-labelledby="connect-title">
-        <p class="section-kicker">Connect</p>
-        <div class="connect-row">
-          <h2 id="connect-title">Follow the work.</h2>
-          <div class="connect-links">
-            <a href="https://github.com/SepoPark">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://www.instagram.com/sepopark/">Instagram <span aria-hidden="true">↗</span></a>
-            <a href="mailto:scien0park@gmail.com">Email <span aria-hidden="true">↗</span></a>
-            <a href="https://orcid.org/0009-0009-1305-2647">ORCID <span aria-hidden="true">↗</span></a>
+      <section class="about-section page-shell" id="about" aria-labelledby="about-title">
+        <div><p class="eyebrow">About this site</p><h2 id="about-title">A portfolio that can grow with me.</h2></div>
+        <div class="about-copy">
+          <p>I use this site to collect finished work, works in progress, and the thinking that connects them.</p>
+          <p>New activities are written as simple text entries, so this portfolio can expand without redesigning the website each time.</p>
+          <div class="contact-list" aria-label="Contact links">
+            <a href="https://github.com/SepoPark">GitHub</a><a href="https://www.instagram.com/sepopark/">Instagram</a><a href="mailto:scien0park@gmail.com">Email</a><a href="https://orcid.org/0009-0009-1305-2647">ORCID</a>
           </div>
         </div>
+      </section>
+
+      <section class="author-cta page-shell">
+        <div><p class="eyebrow">For Joseph</p><h2>Add your next activity without touching the layout.</h2></div>
+        <div><p>Paste text from another file, add a title and category, then copy one ready-made entry into GitHub. Only an authenticated repository owner can publish it.</p><a class="button button-dark" href="/create/">Open author tools</a></div>
       </section>
     </main>
 
     <footer class="site-footer">
+      <div><strong>Joseph Park</strong><p>Projects, writing, and a record of learning.</p></div>
+      <div class="footer-links"><a href="/activities/">Activities</a><a href="/writing/">Writing</a><a href="/create/">Author tools</a></div>
       <p>© <span data-year>2026</span> Joseph Park</p>
-      <p>Physics, mathematics, and computation.</p>
     </footer>
   </body>
 </html>

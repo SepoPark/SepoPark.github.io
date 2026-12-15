@@ -1,14 +1,22 @@
-# SepoPark.github.io
+# Joseph Park — Portfolio & Journal
 
-Personal research website for Joseph Park, focused on theoretical physics,
-mathematics, and computational science.
+A build-free personal portfolio for Joseph's activities, writing, research, and
+interactive explanations. GitHub Pages serves the HTML, CSS, JavaScript, and
+content files directly; there is no server or upload API.
 
-The site is intentionally build-free: GitHub Pages serves `index.html` and the
-local assets directly.
+## Add an activity
 
-Interactive notes are ordinary pages inside `notes/`. The first example,
-`notes/calculus-of-variations/`, visualizes a function variation and the
-arc-length functional without external libraries.
+1. Open `https://sepopark.github.io/create/`.
+2. Paste the activity text and fill in the short fields.
+3. Copy the generated entry.
+4. Open the authenticated GitHub editor linked by the page.
+5. Paste the entry at the top of `content/activities.js` and commit.
+
+The author tool only generates text locally in the browser. It cannot upload or
+publish. Only a GitHub account with write access to this repository can change
+the live site.
+
+See `content/README.md` for the content format.
 
 ## Preview locally
 
