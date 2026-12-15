@@ -1,27 +1,30 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="An activity from Joseph Park's portfolio." />
-    <title>Activity — Joseph Park</title>
+    <meta name="description" content="A post from Joseph Park's personal blog." />
+    <title>Post — Joseph Park</title>
     <link rel="stylesheet" href="/assets/css/site.css" />
     <script src="/content/activities.js" defer></script>
     <script src="/assets/js/site.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <a class="site-brand" href="/" aria-label="Joseph Park, home"><span class="brand-stamp" aria-hidden="true">JP</span><span><strong>Joseph Park</strong><small>Portfolio & Journal</small></span></a>
-      <nav class="site-nav" aria-label="Main navigation"><a href="/activities/">Activities</a><a href="/writing/">Writing</a><a href="/#about">About</a><a class="nav-create" href="/create/">Author tools</a></nav>
-      <button class="theme-button" type="button" data-theme-toggle aria-label="Switch to dark theme">Theme</button>
-    </header>
-    <main id="main" class="article-shell" data-activity-detail>
-      <article>
-        <header class="article-header"><p class="eyebrow" data-detail-category></p><h1 data-detail-title>Loading entry</h1><p class="summary" data-detail-summary></p><div class="article-meta"><time data-detail-date></time><span data-detail-status></span></div></header>
-        <div class="article-body" data-detail-body></div>
-      </article>
-    </main>
-    <footer class="site-footer"><div><strong>Joseph Park</strong><p>Projects, writing, and a record of learning.</p></div><div class="footer-links"><a href="/activities/">Activities</a><a href="/writing/">Writing</a><a href="/create/">Author tools</a></div><p>© <span data-year>2026</span> Joseph Park</p></footer>
+    <header class="blog-header"><div class="header-inner"><a class="blog-title" href="/">Joseph Park<small>Personal blog</small></a><nav class="top-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/activities/">Posts</a><a href="/writing/">Writing</a><a href="/#about">About</a></nav></div></header>
+    <div class="blog-shell">
+      <aside class="blog-sidebar" aria-label="Blog sidebar"><div class="sidebar-inner">
+        <section class="profile"><div class="profile-mark" aria-hidden="true">JP</div><h2>Joseph Park</h2><p>Physics, writing, projects, and ideas in progress.</p></section>
+        <nav class="sidebar-section" aria-label="Post categories"><h2>Categories</h2><div class="category-list"><a href="/activities/">All posts <span data-count="All">0</span></a><a href="/activities/?category=Research">Research <span data-count="Research">0</span></a><a href="/writing/">Writing <span data-count="Writing">0</span></a><a href="/activities/?category=Interactive%20Note">Interactive notes <span data-count="Interactive Note">0</span></a><a href="/activities/?category=Creative">Creative <span data-count="Creative">0</span></a></div></nav>
+        <section class="sidebar-section"><h2>Connect</h2><div class="contact-list"><a href="https://github.com/SepoPark">GitHub</a><a href="https://www.instagram.com/sepopark/">Instagram</a><a href="mailto:scien0park@gmail.com">Email</a></div></section>
+      </div></aside>
+      <main class="blog-main" id="main" data-activity-detail>
+        <article>
+          <header class="article-header"><p class="article-category" data-detail-category></p><h1 data-detail-title>Loading post</h1><p class="summary" data-detail-summary></p><div class="article-meta"><time data-detail-date></time><span data-detail-status></span></div></header>
+          <div class="article-body" data-detail-body></div>
+        </article>
+      </main>
+    </div>
+    <footer class="blog-footer">© <span data-year>2026</span> Joseph Park</footer>
   </body>
 </html>

@@ -1,24 +1,17 @@
-# Adding an activity
+# Adding a blog post
 
-The portfolio is data-driven. Every card and activity page comes from one object
-inside `activities.js`; the HTML layout does not need to be edited.
+Every blog entry is one object in `activities.js`.
 
-## Easiest method
+1. Open `content/activities.js` in GitHub's authenticated editor.
+2. Copy an existing object, including its braces and final comma.
+3. Paste the copy immediately after `window.ACTIVITIES = [` so the newest post
+   appears first.
+4. Replace `slug`, `title`, `date`, `category`, `status`, `summary`, and `body`.
+5. Commit the change.
 
-1. Open `https://sepopark.github.io/create/`.
-2. Enter a title, category, summary, date, and status.
-3. Paste the activity text into the large content box. Basic Markdown is supported.
-4. Choose **Copy entry**.
-5. Follow the link to the authenticated GitHub editor for `content/activities.js`.
-6. Paste the new object immediately after `window.ACTIVITIES = [` so the newest entry is first.
-7. Commit the change. The homepage, Activities page, category filters, and detail
-   page will update automatically.
+Use one of the existing categories—`Research`, `Writing`, `Interactive Note`, or
+`Creative`—when possible. Basic Markdown is supported in the body. The browser
+renders it through a limited text-safe renderer rather than executable HTML.
 
-The page maker uses JSON encoding so pasted text remains data, not executable
-code. The website then displays it through a limited, text-safe Markdown
-renderer.
-
-The page maker cannot upload or publish anything. It makes the entry entirely in
-your browser. A live update still requires a GitHub account with write access to
-this repository to commit the generated entry. Repository permissions—not the
-visibility of the author-tools URL—protect publishing.
+There is no public author tool, upload form, token, or publishing API. Publishing
+always requires repository write access through GitHub.

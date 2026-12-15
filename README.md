@@ -1,20 +1,18 @@
-# Joseph Park — Portfolio & Journal
+# Joseph Park's Blog
 
-A build-free personal portfolio for Joseph's activities, writing, research, and
+A build-free personal blog for Joseph's activities, writing, research, and
 interactive explanations. GitHub Pages serves the HTML, CSS, JavaScript, and
-content files directly; there is no server or upload API.
+content files directly.
 
-## Add an activity
+## Add or edit a post
 
-1. Open `https://sepopark.github.io/create/`.
-2. Paste the activity text and fill in the short fields.
-3. Copy the generated entry.
-4. Open the authenticated GitHub editor linked by the page.
-5. Paste the entry at the top of `content/activities.js` and commit.
+Posts live in `content/activities.js`. To add one, copy an existing object,
+paste it directly after `window.ACTIVITIES = [`, and replace its fields and
+body. Commit the change through GitHub; the home page, archive, category counts,
+and post page update automatically.
 
-The author tool only generates text locally in the browser. It cannot upload or
-publish. Only a GitHub account with write access to this repository can change
-the live site.
+There is no public authoring or upload page. Only a GitHub account with write
+access to this repository can publish changes.
 
 See `content/README.md` for the content format.
 

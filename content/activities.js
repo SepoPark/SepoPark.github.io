@@ -1,13 +1,12 @@
 /*
   Joseph's portfolio content lives here.
 
-  To add a page:
-  1. Open /create/ on the website.
-  2. Paste your activity text and fill in the short fields.
-  3. Copy the generated object.
-  4. Paste it directly below the opening `[` on the next line.
+  To add a post:
+  1. Copy one complete object below, including its final comma.
+  2. Paste it directly below the opening `[` on the next line.
+  3. Replace the title, date, category, summary, and body.
 
-  Keep the comma after each object. The newest entry should go first.
+  Keep the comma after each object. The newest post should go first.
 */
 
 window.ACTIVITIES = [

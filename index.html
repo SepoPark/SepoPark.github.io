@@ -1,109 +1,46 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Joseph Park's personal portfolio: projects, writing, research, and notes." />
-    <meta name="theme-color" content="#f7f3ea" />
-    <title>Joseph Park — Portfolio & Journal</title>
+    <meta name="description" content="Joseph Park's personal blog about physics, writing, projects, and ideas." />
+    <meta name="theme-color" content="#edf2f4" />
+    <title>Joseph Park's Blog</title>
     <link rel="stylesheet" href="/assets/css/site.css" />
     <script src="/content/activities.js" defer></script>
     <script src="/assets/js/site.js" defer></script>
   </head>
-  <body data-page="home">
+  <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <a class="site-brand" href="/" aria-label="Joseph Park, home">
-        <span class="brand-stamp" aria-hidden="true">JP</span>
-        <span><strong>Joseph Park</strong><small>Portfolio & Journal</small></span>
-      </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="/activities/">Activities</a>
-        <a href="/writing/">Writing</a>
-        <a href="/#about">About</a>
-        <a class="nav-create" href="/create/">Author tools</a>
-      </nav>
-      <button class="theme-button" type="button" data-theme-toggle aria-label="Switch to dark theme">Theme</button>
+    <header class="blog-header">
+      <div class="header-inner">
+        <a class="blog-title" href="/">Joseph Park<small>Personal blog</small></a>
+        <nav class="top-nav" aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/activities/">Posts</a><a href="/writing/">Writing</a><a href="/#about">About</a></nav>
+      </div>
     </header>
-
-    <main id="main">
-      <section class="home-hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Hello, I’m Joseph.</p>
-          <h1>A home for the things I <em>make, study,</em> and <em>write.</em></h1>
-          <p class="hero-lede">This is my personal portfolio and working journal—a growing collection of research, creative projects, interactive explanations, and long-form writing.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="/activities/">Browse my activities</a>
-            <a class="text-link" href="/writing/">Read my writing</a>
-          </div>
+    <div class="blog-shell">
+      <aside class="blog-sidebar" aria-label="Blog sidebar">
+        <div class="sidebar-inner">
+          <section class="profile" id="about"><div class="profile-mark" aria-hidden="true">JP</div><h2>Joseph Park</h2><p>I write about physics, mathematics, books, projects, and the ideas I am still working through.</p></section>
+          <nav class="sidebar-section" aria-label="Post categories"><h2>Categories</h2><div class="category-list">
+            <a href="/activities/">All posts <span data-count="All">0</span></a>
+            <a href="/activities/?category=Research">Research <span data-count="Research">0</span></a>
+            <a href="/writing/">Writing <span data-count="Writing">0</span></a>
+            <a href="/activities/?category=Interactive%20Note">Interactive notes <span data-count="Interactive Note">0</span></a>
+            <a href="/activities/?category=Creative">Creative <span data-count="Creative">0</span></a>
+          </div></nav>
+          <section class="sidebar-section"><h2>Connect</h2><div class="contact-list"><a href="https://github.com/SepoPark">GitHub</a><a href="https://www.instagram.com/sepopark/">Instagram</a><a href="mailto:scien0park@gmail.com">Email</a><a href="https://orcid.org/0009-0009-1305-2647">ORCID</a></div></section>
         </div>
-        <div class="hero-desk" aria-label="Portfolio themes">
-          <div class="paper-card paper-one"><span>Research</span><strong>Questions worth following</strong></div>
-          <div class="paper-card paper-two"><span>Writing</span><strong>Stories and books in progress</strong></div>
-          <div class="paper-card paper-three"><span>Notes</span><strong>Ideas made interactive</strong></div>
-        </div>
-      </section>
-
-      <section class="featured-section page-shell" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div><p class="eyebrow">Currently making</p><h2 id="featured-title">Book writing</h2></div>
-          <p>An evolving space for long-form writing, drafts, and the process behind the work.</p>
-        </div>
-        <a class="featured-story" href="/activity/?id=book-writing">
-          <div class="book-object" aria-hidden="true">
-            <div class="book-spine">WORK IN PROGRESS</div>
-            <div class="book-cover"><span>Joseph Park</span><strong>Book writing</strong><small>Notes, drafts, and updates</small></div>
-          </div>
-          <div class="featured-copy">
-            <span class="status-pill">In progress</span>
-            <h3>Following a book from idea to finished work</h3>
-            <p>This page is ready for the title, premise, excerpts, process notes, and milestones you choose to share.</p>
-            <span class="read-link">View the project</span>
-          </div>
-        </a>
-      </section>
-
-      <section class="latest-section page-shell" aria-labelledby="latest-title">
-        <div class="section-heading section-heading-inline">
-          <div><p class="eyebrow">Portfolio</p><h2 id="latest-title">Recent activities</h2></div>
-          <a class="text-link" href="/activities/">View everything</a>
-        </div>
-        <div class="activity-grid" data-activity-list data-limit="4"></div>
-        <noscript><p>Please enable JavaScript to view the activity collection.</p></noscript>
-      </section>
-
-      <section class="categories-section page-shell" aria-labelledby="categories-title">
-        <p class="eyebrow">Explore by interest</p>
-        <h2 id="categories-title">One person, many kinds of work.</h2>
-        <div class="category-grid">
-          <a href="/activities/?category=Research"><span>Research</span><p>Physics, mathematics, computation, and questions I keep returning to.</p></a>
-          <a href="/writing/"><span>Writing</span><p>Book projects, essays, stories, and reflections on making them.</p></a>
-          <a href="/activities/?category=Interactive%20Note"><span>Interactive notes</span><p>Ideas explained through diagrams and experiments you can manipulate.</p></a>
-          <a href="/activities/?category=Creative"><span>Creative work</span><p>Projects that cross design, storytelling, code, and making by hand.</p></a>
-        </div>
-      </section>
-
-      <section class="about-section page-shell" id="about" aria-labelledby="about-title">
-        <div><p class="eyebrow">About this site</p><h2 id="about-title">A portfolio that can grow with me.</h2></div>
-        <div class="about-copy">
-          <p>I use this site to collect finished work, works in progress, and the thinking that connects them.</p>
-          <p>New activities are written as simple text entries, so this portfolio can expand without redesigning the website each time.</p>
-          <div class="contact-list" aria-label="Contact links">
-            <a href="https://github.com/SepoPark">GitHub</a><a href="https://www.instagram.com/sepopark/">Instagram</a><a href="mailto:scien0park@gmail.com">Email</a><a href="https://orcid.org/0009-0009-1305-2647">ORCID</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="author-cta page-shell">
-        <div><p class="eyebrow">For Joseph</p><h2>Add your next activity without touching the layout.</h2></div>
-        <div><p>Paste text from another file, add a title and category, then copy one ready-made entry into GitHub. Only an authenticated repository owner can publish it.</p><a class="button button-dark" href="/create/">Open author tools</a></div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div><strong>Joseph Park</strong><p>Projects, writing, and a record of learning.</p></div>
-      <div class="footer-links"><a href="/activities/">Activities</a><a href="/writing/">Writing</a><a href="/create/">Author tools</a></div>
-      <p>© <span data-year>2026</span> Joseph Park</p>
-    </footer>
+      </aside>
+      <main class="blog-main" id="main">
+        <section class="blog-banner"><p>Joseph Park's blog</p><h1>Notes on what I study, make, and write.</h1><p class="banner-note">A simple record of research, book writing, interactive explanations, and other activities.</p></section>
+        <section aria-labelledby="recent-posts-title">
+          <header class="section-header"><h2 id="recent-posts-title">Recent posts</h2><p><span data-count="All">0</span> posts</p></header>
+          <div class="post-list" data-activity-list data-limit="10"></div>
+          <noscript><p>Please enable JavaScript to view the posts.</p></noscript>
+        </section>
+      </main>
+    </div>
+    <footer class="blog-footer">© <span data-year>2026</span> Joseph Park</footer>
   </body>
 </html>
